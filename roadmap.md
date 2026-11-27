@@ -1,0 +1,1 @@
+- [x] Make site demonstrate the business: real content (practice, capabilities, process, credentials, voices), stronger imagery, refined sections
