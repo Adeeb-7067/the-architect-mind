@@ -2,13 +2,8 @@ import { useEffect, useRef, useState, type RefObject } from "react";
 
 export const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
-export const mapRange = (
-  v: number,
-  inMin: number,
-  inMax: number,
-  outMin = 0,
-  outMax = 1,
-) => clamp((v - inMin) / (inMax - inMin)) * (outMax - outMin) + outMin;
+export const mapRange = (v: number, inMin: number, inMax: number, outMin = 0, outMax = 1) =>
+  clamp((v - inMin) / (inMax - inMin)) * (outMax - outMin) + outMin;
 
 export const smoothstep = (t: number) => {
   const x = clamp(t);
@@ -16,10 +11,7 @@ export const smoothstep = (t: number) => {
 };
 
 /** Progress 0..1 of a tall scene element travelling through the viewport. */
-export function useSceneProgress(
-  ref: RefObject<HTMLElement | null>,
-  ease = 0.12,
-) {
+export function useSceneProgress(ref: RefObject<HTMLElement | null>, ease = 0.12) {
   const [progress, setProgress] = useState(0);
   const reduced = useReducedMotion();
 

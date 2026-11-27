@@ -65,8 +65,7 @@ The experience must feel authored.
 
 Nothing should feel randomly animated.
 
-==================================================
-2. THE HERO IS A CINEMATIC ARCHITECTURAL INSTALLATION
+================================================== 2. THE HERO IS A CINEMATIC ARCHITECTURAL INSTALLATION
 
 DO NOT use a conventional hero banner.
 
@@ -109,8 +108,7 @@ Pin the cinematic section while the sequence is unfolding.
 
 Once the cinematic sequence is complete, release the page naturally.
 
-==================================================
-3. MAKE THE VIDEO INTERACTIVE, NOT DECORATIVE
+================================================== 3. MAKE THE VIDEO INTERACTIVE, NOT DECORATIVE
 
 Treat important moments in the video as interaction events.
 
@@ -149,8 +147,7 @@ A room opening becomes the entrance to a project.
 
 The website and video should feel like one continuous system.
 
-==================================================
-4. CREATE A "DESIGN SYSTEM AS CINEMA"
+================================================== 4. CREATE A "DESIGN SYSTEM AS CINEMA"
 
 Build the visual identity around five words:
 
@@ -269,8 +266,7 @@ Deep negative space.
 
 This should be the emotional pause of the website.
 
-==================================================
-5. THE PORTFOLIO MUST NOT LOOK LIKE A GRID
+================================================== 5. THE PORTFOLIO MUST NOT LOOK LIKE A GRID
 
 Do not make standard portfolio cards.
 
@@ -318,8 +314,7 @@ No shadows around cards.
 
 No generic rounded UI.
 
-==================================================
-6. THE 3D OBJECTS ARE PART OF THE BRAND LANGUAGE
+================================================== 6. THE 3D OBJECTS ARE PART OF THE BRAND LANGUAGE
 
 Use the visual logic of the supplied video's 3D objects throughout the website.
 
@@ -366,8 +361,7 @@ The concept is:
 IDEA BECOMES OBJECT.
 OBJECT BECOMES SPACE.
 
-==================================================
-7. CREATE ONE "IMPOSSIBLE" MOMENT
+================================================== 7. CREATE ONE "IMPOSSIBLE" MOMENT
 
 Include at least one moment that makes the user think:
 
@@ -395,8 +389,7 @@ Do not make it look like a game or sci-fi interface.
 
 It should feel like an advanced architectural visualization technique.
 
-==================================================
-8. TYPOGRAPHY
+================================================== 8. TYPOGRAPHY
 
 Typography must behave like architecture.
 
@@ -430,8 +423,7 @@ Statements should be rare.
 
 When text appears, it should matter.
 
-==================================================
-9. NAVIGATION
+================================================== 9. NAVIGATION
 
 Do not build a conventional navigation bar.
 
@@ -456,8 +448,7 @@ The menu should feel like an architectural index, not a mobile drawer.
 
 Use typography, lines, spacing, and negative space.
 
-==================================================
-10. PROJECT PAGES
+================================================== 10. PROJECT PAGES
 
 Project pages should not feel like separate websites.
 
@@ -486,8 +477,7 @@ Do not force a full page reload unless technically necessary.
 
 Use continuity.
 
-==================================================
-11. MICRO-INTERACTIONS
+================================================== 11. MICRO-INTERACTIONS
 
 Every interaction should be subtle.
 
@@ -516,8 +506,7 @@ No generic "Apple clone" UI.
 
 Motion should feel calm, precise, editorial.
 
-==================================================
-12. SCROLL PHYSICS
+================================================== 12. SCROLL PHYSICS
 
 The scrolling experience is critical.
 
@@ -541,8 +530,7 @@ Support reverse interaction perfectly.
 
 If the user scrolls back upward, animations should reverse elegantly.
 
-==================================================
-13. TRANSITIONS
+================================================== 13. TRANSITIONS
 
 Do not use generic:
 
@@ -572,8 +560,7 @@ A shadow becomes the transition.
 
 A window becomes the next scene.
 
-==================================================
-14. CONTACT AS AN EXIT, NOT A FORM
+================================================== 14. CONTACT AS AN EXIT, NOT A FORM
 
 At the end of the journey, return to darkness.
 
@@ -604,8 +591,7 @@ The website should feel like a complete loop.
 
 ENTER → EXPLORE → DISCOVER → EXIT
 
-==================================================
-15. ART DIRECTION
+================================================== 15. ART DIRECTION
 
 The visual language should feel:
 
@@ -639,8 +625,7 @@ The photography must feel architectural rather than real-estate.
 
 Avoid over-staging.
 
-==================================================
-16. RESPONSIVE DESIGN
+================================================== 16. RESPONSIVE DESIGN
 
 Desktop:
 immersive, spacious, cinematic.
@@ -664,8 +649,7 @@ vertical editorial composition.
 
 Do not destroy the visual hierarchy.
 
-==================================================
-17. PERFORMANCE
+================================================== 17. PERFORMANCE
 
 This must look ambitious without becoming technically careless.
 
@@ -689,8 +673,7 @@ Provide fallbacks for weaker devices.
 
 The website should feel fast despite being visually rich.
 
-==================================================
-18. SOUND
+================================================== 18. SOUND
 
 Do not autoplay audio.
 
@@ -700,8 +683,7 @@ Optionally create a subtle sound toggle for ambient sound, but keep it off by de
 
 Never force audio.
 
-==================================================
-19. CONTENT
+================================================== 19. CONTENT
 
 Use realistic placeholder project names and editorial copy.
 
@@ -729,8 +711,7 @@ THE WAY LIGHT IS FELT.
 
 Keep copy sparse.
 
-==================================================
-20. ENGINEERING EXPECTATIONS
+================================================== 20. ENGINEERING EXPECTATIONS
 
 Build the website as a real production-quality frontend.
 
@@ -763,8 +744,7 @@ Ensure reduced-motion support.
 
 Ensure touch interaction.
 
-==================================================
-21. FINAL QUALITY BAR
+================================================== 21. FINAL QUALITY BAR
 
 Before considering the website finished, evaluate it against this question:
 
@@ -791,8 +771,7 @@ It should communicate craftsmanship WITHOUT explaining craftsmanship.
 
 It should communicate creativity THROUGH THE EXPERIENCE ITSELF.
 
-==================================================
-22. IMPORTANT IMPLEMENTATION RULE
+================================================== 22. IMPORTANT IMPLEMENTATION RULE
 
 Do not blindly follow this specification if a better creative solution emerges during implementation.
 
@@ -831,11 +810,13 @@ Build the experience — not just the website.
 This project is built with TanStack Start and is configured for direct deployment on Vercel.
 
 ### Deploy with Vercel CLI
+
 ```sh
 npx vercel
 ```
 
 ### Deploy via Git
+
 1. Push this repository to GitHub, GitLab, or Bitbucket.
 2. Import the project in your Vercel Dashboard.
 3. Vercel will automatically detect the configuration (`tanstack-start`), build the project, and deploy both static assets and serverless routes.

@@ -64,16 +64,13 @@ export function Exit() {
             >
               INSTAGRAM
             </a>
-            <span className="caption text-ivory/40">
-              MUMBAI 400001 — LISBON 1200
-            </span>
+            <span className="caption text-ivory/40">MUMBAI 400001 — LISBON 1200</span>
             <span className="caption text-ivory/40">
               +91 22 4000 1400 — NEW COMMISSIONS FROM MARCH 2027
             </span>
             <span className="body-copy max-w-[38ch] text-center text-ivory/50">
-              Send the address, the floor plan if you have one, and when you
-              hope to move in. We reply to every enquiry within five days.
-
+              Send the address, the floor plan if you have one, and when you hope to move in. We
+              reply to every enquiry within five days.
             </span>
           </address>
         </div>

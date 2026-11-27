@@ -52,20 +52,18 @@ export function Practice() {
 
       <div className="grid grid-cols-12 gap-x-4 gap-y-12">
         <h2 className="display col-span-12 max-w-[18ch] t-statement md:col-span-7">
-          We design interiors the way an architect designs a building — from the
-          light inward.
+          We design interiors the way an architect designs a building — from the light inward.
         </h2>
         <div className="col-span-12 md:col-span-4 md:col-start-9">
           <p className="body-copy text-muted-foreground">
-            Atelier Nocte is an interior architecture studio working between
-            Mumbai and Lisbon. We take on a small number of projects each year
-            and stay on them from the first survey to the last hinge — drawings,
-            joinery, lighting design, material sourcing and site supervision
-            held by one team.
+            Atelier Nocte is an interior architecture studio working between Mumbai and Lisbon. We
+            take on a small number of projects each year and stay on them from the first survey to
+            the last hinge — drawings, joinery, lighting design, material sourcing and site
+            supervision held by one team.
           </p>
           <p className="body-copy mt-5 text-muted-foreground">
-            Our work is quiet, tactile and built to age well. We are usually
-            engaged for eighteen months to three years.
+            Our work is quiet, tactile and built to age well. We are usually engaged for eighteen
+            months to three years.
           </p>
         </div>
       </div>
@@ -95,9 +93,7 @@ export function Practice() {
           <li key={c.n} className="col-span-12 sm:col-span-6 lg:col-span-3">
             <span className="caption text-muted-foreground">{c.n}</span>
             <h3 className="display mt-4 t-title">{c.title}</h3>
-            <p className="body-copy mt-3 max-w-[34ch] text-muted-foreground">
-              {c.body}
-            </p>
+            <p className="body-copy mt-3 max-w-[34ch] text-muted-foreground">{c.body}</p>
           </li>
         ))}
       </ul>

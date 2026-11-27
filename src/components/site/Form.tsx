@@ -67,8 +67,7 @@ export function Form() {
           className="absolute bottom-[8vh] right-5 max-w-[26ch] text-sm leading-relaxed text-muted-foreground md:right-10"
           style={{ opacity: mapRange(p, 0.45, 0.7) }}
         >
-          Volume before surface. A silhouette is decided long before a material
-          is chosen.
+          Volume before surface. A silhouette is decided long before a material is chosen.
         </p>
       </div>
     </section>

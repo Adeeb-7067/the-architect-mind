@@ -9,7 +9,6 @@ import bronze from "@/assets/mat-bronze.jpg";
 import project04 from "@/assets/project-04.jpg";
 import plaster from "@/assets/mat-plaster.jpg";
 
-
 export type Project = {
   id: string;
   index: string;
@@ -91,7 +90,6 @@ const PROJECTS: Project[] = [
   },
 ];
 
-
 /** Scene VI — an editorial spatial archive, not a grid. */
 export function Archive() {
   const [openId, setOpenId] = useState<string | null>(null);
@@ -131,7 +129,6 @@ export function Archive() {
                   : i === 2
                     ? "col-span-11 col-start-2 md:col-span-6 md:col-start-4"
                     : "col-span-12 md:col-span-5 md:col-start-8 md:-mt-[18vh]"
-
             }
           >
             <button
@@ -173,13 +170,7 @@ export function Archive() {
 }
 
 /** A project is another room of the same building — it expands in place. */
-function ProjectRoom({
-  project,
-  onClose,
-}: {
-  project: Project | null;
-  onClose: () => void;
-}) {
+function ProjectRoom({ project, onClose }: { project: Project | null; onClose: () => void }) {
   return (
     <div
       aria-hidden={!project}
@@ -207,17 +198,27 @@ function ProjectRoom({
 
           <header className="flex min-h-[70vh] flex-col justify-end gutter pb-12 pt-[24vh]">
             <span className="caption text-ivory/45">{project.index}</span>
-            <h2 className="display mt-4 t-hero">
-              {project.title}
-            </h2>
+            <h2 className="display mt-4 t-hero">{project.title}</h2>
             <p className="mt-6 max-w-[34ch] text-sm leading-relaxed text-ivory/60">
               {project.statement}
             </p>
             <dl className="mt-10 grid grid-cols-2 gap-y-4 border-t border-ivory/15 pt-5 caption text-ivory/50 md:grid-cols-4">
-              <div><dt className="text-ivory/30">TYPE</dt><dd className="mt-1">{project.type}</dd></div>
-              <div><dt className="text-ivory/30">PLACE</dt><dd className="mt-1">{project.place}</dd></div>
-              <div><dt className="text-ivory/30">YEAR</dt><dd className="mt-1">{project.year}</dd></div>
-              <div><dt className="text-ivory/30">AREA</dt><dd className="mt-1">410 m²</dd></div>
+              <div>
+                <dt className="text-ivory/30">TYPE</dt>
+                <dd className="mt-1">{project.type}</dd>
+              </div>
+              <div>
+                <dt className="text-ivory/30">PLACE</dt>
+                <dd className="mt-1">{project.place}</dd>
+              </div>
+              <div>
+                <dt className="text-ivory/30">YEAR</dt>
+                <dd className="mt-1">{project.year}</dd>
+              </div>
+              <div>
+                <dt className="text-ivory/30">AREA</dt>
+                <dd className="mt-1">410 m²</dd>
+              </div>
             </dl>
           </header>
 

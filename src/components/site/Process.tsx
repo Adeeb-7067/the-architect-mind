@@ -73,13 +73,9 @@ export function Process() {
                   <div className="flex items-baseline justify-between gap-6">
                     <span className="caption text-ivory/40">{s.n}</span>
                     <h3 className="display grow t-title">{s.title}</h3>
-                    <span className="caption shrink-0 text-ivory/40">
-                      {s.weeks}
-                    </span>
+                    <span className="caption shrink-0 text-ivory/40">{s.weeks}</span>
                   </div>
-                  <p className="body-copy mt-3 max-w-[52ch] pl-12 text-ivory/55">
-                    {s.body}
-                  </p>
+                  <p className="body-copy mt-3 max-w-[52ch] pl-12 text-ivory/55">{s.body}</p>
                 </li>
               );
             })}
@@ -100,9 +96,8 @@ export function Process() {
             }}
           />
           <p className="body-copy mt-5 text-ivory/55">
-            Fees are fixed per stage and quoted after the survey. Typical
-            engagements begin at ₹35 lakh / €38,000 for full interior
-            architecture.
+            Fees are fixed per stage and quoted after the survey. Typical engagements begin at ₹35
+            lakh / €38,000 for full interior architecture.
           </p>
         </div>
       </div>

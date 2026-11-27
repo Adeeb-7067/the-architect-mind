@@ -14,7 +14,6 @@ import { Practice } from "@/components/site/Practice";
 import { Process } from "@/components/site/Process";
 import { Voices } from "@/components/site/Voices";
 
-
 const TITLE = "Atelier Nocte — Interior Architecture";
 const DESC =
   "A scroll-driven spatial essay: threshold, form, material, light and proportion, from the interior architecture studio Atelier Nocte.";
@@ -36,9 +35,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <main className="bg-void text-ivory">
-      <h1 className="sr-only">
-        Atelier Nocte — interior architecture studio, Mumbai and Lisbon
-      </h1>
+      <h1 className="sr-only">Atelier Nocte — interior architecture studio, Mumbai and Lisbon</h1>
       <Cursor />
       <SpatialIndex />
       <Threshold />
@@ -56,4 +53,3 @@ function Index() {
     </main>
   );
 }
-

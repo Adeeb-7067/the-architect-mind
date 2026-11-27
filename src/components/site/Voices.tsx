@@ -12,20 +12,13 @@ const VOICES = [
     what: "HOSPITALITY GROUP, LISBON",
   },
   {
-    quote:
-      "Two years on, nothing has dated and nothing has failed. That is the whole review.",
+    quote: "Two years on, nothing has dated and nothing has failed. That is the whole review.",
     who: "A. FONSECA",
     what: "APARTMENT, PORTO",
   },
 ];
 
-const PRESS = [
-  "WALLPAPER*",
-  "DEZEEN",
-  "ARCHITECTURAL DIGEST",
-  "SIGHT UNSEEN",
-  "DOMUS",
-];
+const PRESS = ["WALLPAPER*", "DEZEEN", "ARCHITECTURAL DIGEST", "SIGHT UNSEEN", "DOMUS"];
 
 /** Scene IX — VOICES. Evidence that the work lands. */
 export function Voices() {
@@ -51,14 +44,10 @@ export function Voices() {
                 : "col-span-12 md:col-span-5"
             }
           >
-            <blockquote className="display t-title max-w-[22ch]">
-              “{v.quote}”
-            </blockquote>
+            <blockquote className="display t-title max-w-[22ch]">“{v.quote}”</blockquote>
             <div className="mt-6 border-t border-line pt-3">
               <span className="caption">{v.who}</span>
-              <span className="caption ml-3 text-muted-foreground">
-                {v.what}
-              </span>
+              <span className="caption ml-3 text-muted-foreground">{v.what}</span>
             </div>
           </li>
         ))}

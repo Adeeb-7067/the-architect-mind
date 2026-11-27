@@ -14,7 +14,6 @@ const ENTRIES = [
   { id: "exit", label: "CONTACT", n: "XI" },
 ];
 
-
 /** Floating wordmark + spatial index overlay (no conventional nav bar). */
 export function SpatialIndex() {
   const [open, setOpen] = useState(false);
@@ -27,9 +26,7 @@ export function SpatialIndex() {
   }, []);
 
   useEffect(() => {
-    const zones = Array.from(
-      document.querySelectorAll<HTMLElement>("[data-tone]"),
-    );
+    const zones = Array.from(document.querySelectorAll<HTMLElement>("[data-tone]"));
     if (!zones.length) return;
     const check = () => {
       const y = 48;

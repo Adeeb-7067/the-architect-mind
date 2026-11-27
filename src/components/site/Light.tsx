@@ -41,9 +41,7 @@ export function Light() {
           }}
         />
 
-        <span className="caption absolute left-6 top-24 text-ivory/40 md:left-10">
-          V — LIGHT
-        </span>
+        <span className="caption absolute left-6 top-24 text-ivory/40 md:left-10">V — LIGHT</span>
 
         <h2
           className="display absolute inset-x-6 top-1/2 -translate-y-1/2 t-statement md:inset-x-[16vw]"

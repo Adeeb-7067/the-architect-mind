@@ -44,10 +44,7 @@ export function Material() {
           style={{ transform: `translate3d(${x}vw, -50%, 0)` }}
         >
           {MATERIALS.map((m, i) => (
-            <figure
-              key={m.name}
-              className="relative w-[54vw] shrink-0 md:w-[38vw]"
-            >
+            <figure key={m.name} className="relative w-[54vw] shrink-0 md:w-[38vw]">
               <img
                 src={m.src}
                 alt={`${m.name} surface study`}

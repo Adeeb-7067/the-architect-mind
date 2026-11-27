@@ -92,8 +92,7 @@ export function Dissection() {
           className="absolute bottom-[8vh] left-6 max-w-[26ch] text-sm leading-relaxed text-ivory/55 md:left-10"
           style={{ opacity: 0.4 + split * 0.6 }}
         >
-          Every room is a stack of decisions. Pull them apart and the drawing
-          returns.
+          Every room is a stack of decisions. Pull them apart and the drawing returns.
         </p>
       </div>
     </section>

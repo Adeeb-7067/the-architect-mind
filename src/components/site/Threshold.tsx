@@ -46,7 +46,10 @@ export function Threshold() {
       isSeeking = true;
       lastSeekTime = performance.now();
       try {
-        if ("fastSeek" in v && typeof (v as unknown as { fastSeek: (t: number) => void }).fastSeek === "function") {
+        if (
+          "fastSeek" in v &&
+          typeof (v as unknown as { fastSeek: (t: number) => void }).fastSeek === "function"
+        ) {
           (v as unknown as { fastSeek: (t: number) => void }).fastSeek(targetTime);
         } else {
           v.currentTime = targetTime;
@@ -107,7 +110,6 @@ export function Threshold() {
       v.removeEventListener("seeked", onSeeked);
     };
   }, [reduced]);
-
 
   const open = mapRange(p, 0.03, 0.42);
   const doorW = 0.4 + open * 49.6; // % half-width of the aperture
